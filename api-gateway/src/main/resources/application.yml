@@ -70,3 +70,7 @@ logging:
   level:
     com.cypher.gateway: DEBUG
     org.springframework.cloud.gateway: INFO
+
+# cors defaults explicitly set for preflight
+spring.cloud.gateway.default-filters:
+  - DedupeResponseHeader=Access-Control-Allow-Credentials Access-Control-Allow-Origin
