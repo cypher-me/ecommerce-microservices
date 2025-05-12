@@ -28,3 +28,11 @@ management:
   endpoint:
     health:
       show-details: always
+
+# ensure actuator is fully accessible for healthchecks
+management:
+  endpoint:
+    health:
+      show-details: always
+  security:
+    enabled: false
