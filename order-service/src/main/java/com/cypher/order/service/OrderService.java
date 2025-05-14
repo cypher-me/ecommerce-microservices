@@ -155,3 +155,4 @@ public class OrderService {
         return "ORD-" + timestamp + "-" + unique;
     }
 }
+// TODO(v1.1): add audit trail for status changes with userId and timestamp

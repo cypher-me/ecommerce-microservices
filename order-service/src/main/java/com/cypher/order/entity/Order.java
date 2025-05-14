@@ -76,3 +76,4 @@ public class Order {
     public LocalDateTime getCreatedAt() { return createdAt; }
     public LocalDateTime getUpdatedAt() { return updatedAt; }
 }
+// Index: order_number is frequently queried — covered by UNIQUE constraint in DDL
