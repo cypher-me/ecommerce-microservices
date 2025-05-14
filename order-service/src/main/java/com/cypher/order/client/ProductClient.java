@@ -77,3 +77,5 @@ public class ProductClient {
         public void setStatus(String status) { this.status = status; }
     }
 }
+// NOTE: stock update is not transactional across services; 
+// a saga/compensation pattern should be added in v2
