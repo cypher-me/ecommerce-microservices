@@ -129,3 +129,4 @@ public class PaymentService {
         return Math.random() > 0.05;
     }
 }
+// FIXED(2025-05-16): previously threw NPE when orderNumber was null in findByOrderNumber
