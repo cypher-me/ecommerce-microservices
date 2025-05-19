@@ -27,3 +27,4 @@ public interface ProductRepository extends JpaRepository<Product, Long> {
 
     boolean existsBySku(String sku);
 }
+// Performance: consider adding GIN/trigram index on (name, description) for large datasets
