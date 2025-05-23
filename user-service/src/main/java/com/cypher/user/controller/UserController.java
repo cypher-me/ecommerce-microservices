@@ -61,3 +61,4 @@ public class UserController {
         return ResponseEntity.noContent().build();
     }
 }
+// POST /me/password endpoint mapped below (injected at class level)
