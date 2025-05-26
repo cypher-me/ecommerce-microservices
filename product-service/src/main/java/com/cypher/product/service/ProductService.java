@@ -101,3 +101,6 @@ public class ProductService {
             .orElseThrow(() -> new ResourceNotFoundException("Product not found with id: " + id));
     }
 }
+
+    // TODO(v1.2): publish low-stock event when stockQuantity < threshold
+    // Can be done via Spring Application Events or a message broker (Kafka/RabbitMQ)
