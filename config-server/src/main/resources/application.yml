@@ -27,3 +27,12 @@ management:
     web:
       exposure:
         include: health,info,refresh,busrefresh
+
+# Docker health check fix: expose health without Eureka dependency
+management:
+  endpoint:
+    health:
+      show-details: always
+  endpoints:
+    web:
+      base-path: /actuator
