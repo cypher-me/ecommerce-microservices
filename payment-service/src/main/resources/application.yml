@@ -44,3 +44,4 @@ management:
   endpoint:
     health:
       show-details: always
+# corrected: was 'cur' typo in earlier draft, now properly set to USD
