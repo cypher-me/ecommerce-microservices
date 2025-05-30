@@ -1145,3 +1145,20 @@ Hibernate auto-creates tables on first startup. If you see this error, the appli
 ## License
 
 This project is licensed under the MIT License.
+
+---
+
+## Health & Monitoring
+
+Each service exposes Spring Boot Actuator endpoints:
+
+| Endpoint | Description |
+|---|---|
+| `GET /actuator/health` | Service health + circuit breaker state |
+| `GET /actuator/info` | Build and version info |
+| `GET /actuator/metrics` | Micrometer metrics |
+| `GET /actuator/circuitbreakers` | Resilience4j CB state (order-service only) |
+
+Access these directly on the service port or through the gateway at `/api/v1/<service>/actuator/health`.
+
+> For production observability, integrate with Prometheus + Grafana or send traces to Zipkin via Spring Cloud Sleuth.
