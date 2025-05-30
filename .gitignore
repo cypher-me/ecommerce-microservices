@@ -27,3 +27,7 @@ logs/
 
 # OS
 Thumbs.db
+
+# Environment files — never commit secrets
+.env
+*.env.local
